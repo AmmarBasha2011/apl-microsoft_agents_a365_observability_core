@@ -1,20 +1,20 @@
 {
-  "name": "microsoft_agents_a365_observability_core",
-  "package": "microsoft-agents-a365-observability-core",
-  "version": "1.0.0",
-  "title": "مكتبة microsoft_agents_a365_observability_core — مكتبة docs للغة APL للغة APL",
-  "description": "مكتبة docs للغة APL. كلمات عربية للغة APL تلف حزمة docs.",
-  "entry": "microsoft_agents_a365_observability_core_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "microsoft-agents-a365-observability-core"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "microsoft_agents_a365_observability_core"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-microsoft_agents_a365_observability_core"
+ "name": "microsoft_agents_a365_observability_core",
+ "package": "microsoft-agents-a365-observability-core",
+ "version": "1.0.0",
+ "title": "مكتبة microsoft_agents_a365_observability_core للغة APL",
+ "description": "مكتبة docs للغة APL. كلمات عربية للغة APL تلف حزمة docs.",
+ "entry": "microsoft_agents_a365_observability_core_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "microsoft-agents-a365-observability-core"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "microsoft_agents_a365_observability_core"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-microsoft_agents_a365_observability_core"
 }
